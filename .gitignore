@@ -1,0 +1,20 @@
+# VS / .NET
+**/bin/
+**/obj/
+**/.vs/
+*.user
+*.suo
+
+# Angular / Node
+client/node_modules/
+client/dist/
+client/.angular/
+npm-debug.log*
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
